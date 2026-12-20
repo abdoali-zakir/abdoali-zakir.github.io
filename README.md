@@ -1,44 +1,17 @@
-# Portfolio — React + Tailwind + Framer Motion
+# Abdoali Mazhar Zakir, portfolio
 
-## Run locally
-```bash
-npm install
-npm run dev
-```
+A static site: plain HTML, CSS and JavaScript. No build step and no npm.
 
-## Build
-```bash
-npm run build   # outputs to dist/
-npm run preview # preview the production build locally
-```
+- `index.html` holds all the content.
+- `assets/css/styles.css` starts with the design tokens (colours, type, spacing, motion).
+- `assets/js/main.js` adds the theme toggle, the pipeline scroll, the tech graph, copy email and Sydney time. The page reads fine without it.
+- `assets/fonts/` holds self-hosted Latin subsets of Inter, Newsreader and JetBrains Mono (SIL OFL 1.1, see `OFL.txt`).
+- `legacy/` is the previous React and Vite version, kept for reference and not deployed.
 
-## Deploy to GitHub Pages (abdoali-zakir.github.io)
+Run it locally:
 
-This repo includes `.github/workflows/deploy.yml`, which builds and deploys
-automatically on every push to `main`.
+    python3 -m http.server
 
-One-time setup on GitHub:
-1. Push this project to your `abdoali-zakir.github.io` repo (replacing its contents).
-2. Go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Push to `main` — the site rebuilds and deploys automatically within ~1 minute.
+Deploy: `.github/workflows/deploy.yml` publishes the site on every push to `main`. It leaves out `legacy/`. In the repo settings, Pages > Source must be "GitHub Actions".
 
-## Your resume PDF
-
-Put `Abdoali_Zakir_Resume.pdf` in the `public/` folder (same folder as
-`favicon.svg`). Anything in `public/` is copied as-is to the site root at
-build time, so `public/Abdoali_Zakir_Resume.pdf` becomes
-`https://abdoali-zakir.github.io/Abdoali_Zakir_Resume.pdf` — matching the
-links already wired up in `src/data.js`.
-
-## Editing content
-
-Everything text-based — bio, experience, projects, skills, tech graph edges —
-lives in `src/data.js`. Edit that one file for content changes; component
-files handle layout/animation only.
-
-## Themes
-
-Same 5 themes as before (Light / Dark / Cyberpunk / Matrix / Minimal), now
-driven by `src/hooks/useTheme.js` + CSS variables in `src/index.css`. Dots are
-in the nav, top-right. Defaults to Dark per the "premium dark mode" brief —
-change the default in `useTheme.js` if you'd rather default to Light.
+The tech graph is built from the "Show as a list" table in `index.html`. Edit the table and the graph follows.
