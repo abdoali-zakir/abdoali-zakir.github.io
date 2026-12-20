@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /legacy/
 
-Sitemap: https://abdozak786.github.io/sitemap.xml
+Sitemap: https://abdoali-zakir.github.io/sitemap.xml
