@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Abdoali Mazhar Zakir</title>
+  <meta name="description" content="This page does not exist. Go to the home page of Abdoali Mazhar Zakir's portfolio.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <!-- GitHub Pages serves this file at any missing path, so asset paths start from the site root. -->
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      try {
+        var t = localStorage.getItem('az-theme');
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    .nf { min-height: 100vh; min-height: 100dvh; display: grid; align-content: center; gap: 1.5rem; padding-block: 4rem; }
+    .nf h1 { font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.5rem, 1.6rem + 4.4vw, 5rem); letter-spacing: -0.025em; line-height: 1.02; }
+    .nf p { color: var(--ink-2); max-width: 46ch; font-size: var(--step-1); }
+    .nf .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main class="nf wrap" id="main">
+    <p class="mono">404</p>
+    <h1>This page doesn't exist</h1>
+    <p>The link may be old or mistyped. Everything is on the home page.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="/">Go to the home page</a>
+      <a class="btn" href="mailto:abdoali30112004@gmail.com">Email</a>
+    </div>
+  </main>
+</body>
+</html>

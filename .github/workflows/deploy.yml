@@ -1,5 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Static site: no build step. Copies the public files into _site
+# (leaving out /legacy/, the workflow folder and the README) and deploys them.
+
 on:
   push:
     branches: [main]
@@ -19,15 +22,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
-      - run: npm ci
-      - run: npm run build
+      - name: Collect site files
+        run: |
+          mkdir _site
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'legacy' \
+            --exclude '_site' --exclude 'README.md' ./ _site/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: _site
 
   deploy:
     needs: build

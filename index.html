@@ -1,24 +1,722 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abdoali Mazhar Zakir — Software Engineer</title>
-    <meta name="description" content="Software Engineer specialising in scalable data systems, ETL pipelines, graph databases, and applied ML. UNSW Honours 2026." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <script>
-      (function () {
-        try {
-          var t = localStorage.getItem("amz-theme");
-          document.documentElement.dataset.theme = t || "dark";
-        } catch (e) {}
-      })();
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdoali Mazhar Zakir | Software Engineer, Data Engineering and Analytics</title>
+  <meta name="description" content="Abdoali Mazhar Zakir is a Software Engineering (Honours) student graduating from UNSW Sydney, focused on data engineering, analytics and machine learning, and looking for a graduate role.">
+  <meta name="google-site-verification" content="rE9LPIVGRgpT9TLKTNn7DPJfNUi2wRhAsJ4jvkuLj90" />
+  <meta name="author" content="Abdoali Mazhar Zakir">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F9F9F8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F0F12" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://abdozak786.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Abdoali Mazhar Zakir">
+  <meta property="og:title" content="Abdoali Mazhar Zakir | Software Engineer">
+  <meta property="og:description" content="Data engineering, analytics and machine learning. UNSW Software Engineering (Honours), Sydney. Looking for graduate roles.">
+  <meta property="og:url" content="https://abdozak786.github.io/">
+  <meta property="og:image" content="https://abdozak786.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abdoali Mazhar Zakir, Software Engineer, Data Engineering and Analytics, Machine Learning">
+  <meta property="og:locale" content="en_AU">
+  <meta property="profile:first_name" content="Abdoali">
+  <meta property="profile:last_name" content="Zakir">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abdoali Mazhar Zakir | Software Engineer">
+  <meta name="twitter:description" content="Data engineering, analytics and machine learning. UNSW Software Engineering (Honours), Sydney. Looking for graduate roles.">
+  <meta name="twitter:image" content="https://abdozak786.github.io/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Abdoali Mazhar Zakir, Software Engineer, Data Engineering and Analytics, Machine Learning">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script>
+    /* Set the theme before first paint: saved choice, else the device setting. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('az-theme');
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        d.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Abdoali Mazhar Zakir",
+    "jobTitle": "Software Engineer",
+    "description": "Software Engineering (Honours) student at UNSW Sydney focused on data engineering, analytics and machine learning.",
+    "url": "https://abdozak786.github.io/",
+    "email": "mailto:abdoali30112004@gmail.com",
+    "image": "https://abdozak786.github.io/assets/img/og-image.png",
+    "address": { "@type": "PostalAddress", "addressLocality": "Sydney", "addressRegion": "NSW", "addressCountry": "AU" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of New South Wales (UNSW)", "url": "https://www.unsw.edu.au/" },
+    "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "Neo4j Certified Professional" },
+    "knowsAbout": ["Data engineering", "Data analytics", "Machine learning", "ETL", "Python", "SQL", "PySpark", "Neo4j", "Graph neural networks"],
+    "sameAs": [
+      "https://github.com/abdoali-zakir",
+      "https://www.linkedin.com/in/abdoali-zakir-08b739249"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-out" viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 16 16"><rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.5 3.5V3A1.5 1.5 0 0 0 9 1.5H4A1.5 1.5 0 0 0 2.5 3v5A1.5 1.5 0 0 0 4 9.5h.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 16 16"><rect x="1.75" y="3.25" width="12.5" height="9.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m2.5 4.5 5.5 4 5.5-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 16 16"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5a5.8 5.8 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner wrap">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">AZ</span>
+        <span class="brand__name">Abdoali Zakir</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list" hidden>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <ul class="site-nav__list" id="nav-list">
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--ghost btn--sm resume-link" href="Abdoali_Zakir_Resume.pdf" target="_blank" rel="noopener">Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" hidden>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" aria-labelledby="hero-name">
+      <div class="hero__top enter enter--1">
+        <p class="status"><span class="status__dot" aria-hidden="true"></span>Looking for graduate roles</p>
+        <p class="hero__place mono">Sydney, Australia</p>
+      </div>
+      <h1 class="hero__name enter enter--2" id="hero-name">Abdoali Mazhar Zakir</h1>
+      <p class="hero__role enter enter--3">Software Engineer <span aria-hidden="true">|</span> Data Engineering and Analytics <span aria-hidden="true">|</span> Machine Learning</p>
+      <p class="hero__summary enter enter--4">
+        I'm a Software Engineering (Honours) student graduating from UNSW in December 2026, focused on data engineering, analytics and machine learning.
+        At TCS I loaded more than 100,000 records into a Neo4j knowledge graph, at Enigma I cut weekly reporting time by 40%, and my thesis system works with about 91,000 papers.
+        I'm looking for a full-time graduate role in data engineering, data analytics or software engineering.
+      </p>
+      <div class="hero__actions enter enter--5">
+        <a class="btn btn--primary" href="mailto:abdoali30112004@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <a class="btn resume-link" href="Abdoali_Zakir_Resume.pdf" target="_blank" rel="noopener">Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span></a>
+        <a class="btn" href="https://github.com/abdoali-zakir" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/abdoali-zakir-08b739249" target="_blank" rel="noopener">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+
+    <!-- ============ PROOF STRIP ============ -->
+    <section class="proof wrap enter enter--6" aria-label="Highlights">
+      <ul class="proof__list">
+        <li><a href="#exp-tcs"><span class="proof__fact">100,000+ records</span><span class="proof__note">loaded into a Neo4j knowledge graph at TCS</span></a></li>
+        <li><a href="#exp-enigma"><span class="proof__fact">40% less time</span><span class="proof__note">on weekly reporting at Enigma, from 5 hours to 3</span></a></li>
+        <li><a href="#sentinel"><span class="proof__fact">5 checks, 6 repairs</span><span class="proof__note">in Sentinel ETL, my data quality platform</span></a></li>
+        <li><a href="#research"><span class="proof__fact">~91,000 papers</span><span class="proof__note">in my honours thesis on citation prediction</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section wrap" id="experience" aria-labelledby="experience-title">
+      <header class="section__head">
+        <h2 id="experience-title">Experience</h2>
+        <p class="section__dek">Two data internships and a student software team, newest first.</p>
+      </header>
+
+      <div class="roles">
+        <article class="role reveal" id="exp-futures">
+          <div class="role__meta">
+            <p class="mono">August to October 2026</p>
+            <p class="role__where">Sydney</p>
+          </div>
+          <div class="role__body">
+            <h3 class="role__title">Data Analyst Intern <span class="role__org">Futures Sport &amp; Entertainment</span></h3>
+            <p class="role__context">A sports and entertainment marketing agency, part of the Omnicom and IPG group. I worked in the data team and supported client reporting.</p>
+            <ul class="bullets">
+              <li><strong>Laver Cup analysis.</strong> Collected and analysed data on the first hour of play for the Laver Cup from 2017 to 2025. I delivered the exposure results on the same day they were requested, so the client could use them in time.</li>
+              <li><strong>New Zealand Rugby data.</strong> Collected, cleaned and checked news and social media data and turned it into structured datasets for client reporting.</li>
+              <li><strong>Supplier research.</strong> Researched a business that supplies news clips for the South Africa and New Zealand region. The founder of Futures recognised this work directly.</li>
+              <li><strong>Social media data.</strong> Worked on finding and cleaning social presence data for client reports.</li>
+            </ul>
+            <p class="learned"><span class="learned__label">What I learned</span> Getting messy real-world data into a state you can trust, working to same-day deadlines, and explaining findings clearly to non-technical people.</p>
+          </div>
+        </article>
+
+        <article class="role reveal" id="exp-tcs">
+          <div class="role__meta">
+            <p class="mono">January to February 2026</p>
+            <p class="role__where">Tata Consultancy Services</p>
+          </div>
+          <div class="role__body">
+            <h3 class="role__title">Data Engineer Intern <span class="role__org">Tata Consultancy Services (TCS)</span></h3>
+            <p class="role__context">I worked in an Agile team on a financial crime compliance project.</p>
+            <ul class="bullets">
+              <li>Built a data pipeline using <strong>Databricks and PySpark</strong> that loaded more than <strong>100,000 transaction and account records</strong> into a <strong>Neo4j knowledge graph</strong>, so investigators could see how accounts connect.</li>
+              <li>Checked data quality and model outputs before results went to stakeholders, so findings were accurate and traceable.</li>
+              <li>Presented results to industry stakeholders in plain language and worked to milestone reviews.</li>
+            </ul>
+            <p class="learned"><span class="learned__label">What I learned</span> How graph databases show patterns that tables hide, and why data checks matter when the results affect compliance decisions.</p>
+          </div>
+        </article>
+
+        <article class="role reveal" id="exp-enigma">
+          <div class="role__meta">
+            <p class="mono">September 2023 to May 2024</p>
+            <p class="role__where">Manipal, India</p>
+          </div>
+          <div class="role__body">
+            <h3 class="role__title">Software Developer <span class="role__org">Enigma Technical Society, Manipal</span></h3>
+            <ul class="bullets">
+              <li>Worked in a six-member Agile team building tools for a student technical society, including a members management platform and a task assignment platform.</li>
+              <li>Cut weekly manual reporting time by <strong>40% (from 5 hours to 3)</strong> using Python scripts and GitHub Actions refreshes over a PostgreSQL data layer.</li>
+              <li>Used Tableau for data profiling and data protection work.</li>
+              <li>Also served as <strong>Software Team Lead</strong> and <strong>Sports Captain</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <header class="section__head">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section__dek">Three in depth, then the rest. Each one lists the stack it actually used.</p>
+      </header>
+
+      <!-- Tier 1: Sentinel ETL, the showpiece -->
+      <article class="feature" id="sentinel" aria-labelledby="sentinel-title">
+        <div class="feature__head">
+          <p class="meta mono">Personal project <span aria-hidden="true">·</span> June to August 2026</p>
+          <h3 class="feature__title" id="sentinel-title">Sentinel ETL <span class="feature__sub">Data quality platform</span></h3>
+          <p class="feature__lede">A platform that takes messy data files, checks them, fixes what it safely can and records everything it did.</p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Python</li><li>FastAPI</li><li>Next.js 14</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>DuckDB</li><li>Pandas</li><li>OpenAI API</li>
+          </ul>
+          <p class="card-links">
+            <a class="link" href="https://github.com/abdoali-zakir/Sentinal_ETL" target="_blank" rel="noopener">View on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </div>
+
+        <!-- Pipeline scroll: steps scroll past a sticky illustration that follows them -->
+        <div class="pipeline is-s1 is-s2 is-s3" data-stage="3">
+          <ol class="pipeline__steps">
+            <li class="pstep" data-step="0">
+              <p class="pstep__num mono">Step 1 <span aria-hidden="true">·</span> Bronze</p>
+              <h4 class="pstep__title">Land the raw file</h4>
+              <p>Every upload is stored as it arrived, with a version number. Bronze, Silver and Gold layers (the Medallion design) keep versioning and lineage, so any value can be traced back to its source file.</p>
+            </li>
+            <li class="pstep" data-step="1">
+              <p class="pstep__num mono">Step 2 <span aria-hidden="true">·</span> Validate</p>
+              <h4 class="pstep__title">Run five checks</h4>
+              <p>Nulls, data types, duplicates, schema drift and dates. Every dataset gets a quality score from 0 to 100.</p>
+            </li>
+            <li class="pstep" data-step="2">
+              <p class="pstep__num mono">Step 3 <span aria-hidden="true">·</span> Repair</p>
+              <h4 class="pstep__title">Fix what is safe, log the rest</h4>
+              <p>Six repair strategies fix what they safely can. When something can't be fixed safely, it is logged instead of guessed.</p>
+            </li>
+            <li class="pstep" data-step="3">
+              <p class="pstep__num mono">Step 4 <span aria-hidden="true">·</span> Silver and Gold</p>
+              <h4 class="pstep__title">Promote, with every step recorded</h4>
+              <p>One quick-ingest call chains ingest, validation, repair and promotion, and records each step as a pipeline run. A dashboard shows runs and data health, next to an audit log.</p>
+            </li>
+          </ol>
+
+          <div class="pipeline__stage">
+            <figure class="pviz" role="img" aria-label="Illustration with sample rows: a raw file lands in Bronze, five checks flag a null, a number stored as text, a duplicate, a new column and a date format, safe fixes are applied, the null is logged, and clean rows move to Silver and Gold.">
+              <div class="pviz__track" aria-hidden="true">
+                <span class="pviz__rail"><span class="pviz__fill"></span></span>
+                <span class="pviz__node" data-n="0">Bronze</span>
+                <span class="pviz__node" data-n="2">Silver</span>
+                <span class="pviz__node" data-n="3">Gold</span>
+              </div>
+
+              <div class="pviz__file" aria-hidden="true">
+                <div class="pviz__filehead mono">
+                  <span>orders.csv</span>
+                  <span class="pviz__ver">v1</span>
+                  <span class="pviz__sample">sample rows</span>
+                </div>
+                <div class="pviz__table">
+                  <div class="pviz__row pviz__row--head"><span>id</span><span>name</span><span>amount</span><span>date</span><span class="pviz__drift">state</span></div>
+                  <div class="pviz__row"><span>1001</span><span>Lee</span><span>120.50</span><span>2026-08-01</span><span class="pviz__drift">NSW</span></div>
+                  <div class="pviz__row pviz__row--logged"><span>1002</span><span class="pviz__cell is-bad" data-check="nulls"><span class="v v--raw">null</span><span class="v v--fix">null</span></span><span>89.00</span><span>2026-08-02</span><span class="pviz__drift">VIC</span></div>
+                  <div class="pviz__row"><span>1003</span><span>Patel</span><span class="pviz__cell is-bad" data-check="types"><span class="v v--raw">"45"</span><span class="v v--fix">45.00</span></span><span>2026-08-02</span><span class="pviz__drift">NSW</span></div>
+                  <div class="pviz__row pviz__row--dupe"><span>1003</span><span>Patel</span><span>"45"</span><span>2026-08-02</span><span class="pviz__drift">NSW</span></div>
+                  <div class="pviz__row"><span>1004</span><span>Nguyen</span><span>60.00</span><span class="pviz__cell is-bad" data-check="dates"><span class="v v--raw">2 Aug 2026</span><span class="v v--fix">2026-08-02</span></span><span class="pviz__drift">QLD</span></div>
+                </div>
+              </div>
+
+              <ul class="pviz__checks mono" aria-hidden="true">
+                <li data-check="nulls">Nulls</li>
+                <li data-check="types">Types</li>
+                <li data-check="dupes">Duplicates</li>
+                <li data-check="drift">Schema drift</li>
+                <li data-check="dates">Dates</li>
+              </ul>
+
+              <ol class="pviz__log mono" aria-hidden="true">
+                <li class="pviz__log-head">audit log</li>
+                <li class="pviz__log-item" data-at="2">cast amount "45" to 45.00</li>
+                <li class="pviz__log-item" data-at="2">removed duplicate row 1003</li>
+                <li class="pviz__log-item" data-at="2">date "2 Aug 2026" to 2026-08-02</li>
+                <li class="pviz__log-item" data-at="2">new column "state" recorded</li>
+                <li class="pviz__log-item pviz__log-item--warn" data-at="2">row 1002 name is null: logged, not guessed</li>
+                <li class="pviz__log-item pviz__log-item--ok" data-at="3">promoted to Gold, lineage to v1 kept</li>
+              </ol>
+            </figure>
+          </div>
+        </div>
+
+        <div class="expand">
+          <button class="expand__btn" type="button" aria-expanded="false" aria-controls="sentinel-more" hidden>
+            <span class="expand__label">Show details</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+          </button>
+          <div class="expand__body" id="sentinel-more">
+            <ul class="bullets">
+              <li><strong>Bronze, Silver and Gold layers</strong> (the Medallion design) with versioning and lineage, so you can trace any value back to its source file.</li>
+              <li><strong>Five validation checks:</strong> nulls, data types, duplicates, schema drift and dates.</li>
+              <li>A <strong>0 to 100 quality score</strong> for every dataset.</li>
+              <li><strong>Six repair strategies.</strong> When something can't be fixed safely, it is logged instead of guessed.</li>
+              <li>A one-call <strong>quick-ingest</strong> that chains ingest, validation, repair and promotion, with each step recorded as a pipeline run.</li>
+              <li>A <strong>dashboard</strong> showing pipeline runs and data health, plus an <strong>audit log</strong>.</li>
+              <li>An <strong>AI repair assistant</strong> using GPT-4o-mini function calling to help explain and fix data problems.</li>
+              <li>Database design with SQLAlchemy models and Alembic migrations, with unit tests.</li>
+            </ul>
+            <p class="todo"><span class="badge badge--plan">Still to come</span> Scheduled runs, incremental (record-level) loading, a quality-trend chart and cloud deployment.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tier 1 and 2: bento -->
+      <div class="bento">
+        <article class="tile tile--lg tile--jarvis reveal" id="jarvis" aria-labelledby="jarvis-title">
+          <p class="meta mono">Personal project <span aria-hidden="true">·</span> August 2026 to present</p>
+          <h3 class="tile__title" id="jarvis-title">Jarvis <span class="tile__sub">Local AI assistant</span> <span class="badge badge--wip">In progress</span></h3>
+          <p>A personal assistant that runs on my own computer and uses a language model that can call tools, with strict safety rules around it.</p>
+          <dl class="facts">
+            <div><dt>Tool rounds</dt><dd>Up to 6, with up to 4 calls each</dd></div>
+            <div><dt>Risk tiers</dt><dd>0 to 3, higher tiers and unknown tools blocked</dd></div>
+            <div><dt>Tests</dt><dd>About 12 pytest test files</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Technologies">
+            <li>Python 3.12</li><li>FastAPI</li><li>Mistral API</li><li>Tauri 2</li><li>React</li><li>Neo4j</li><li>SQLite</li><li>pytest</li>
+          </ul>
+          <div class="expand">
+            <button class="expand__btn" type="button" aria-expanded="false" aria-controls="jarvis-more" hidden>
+              <span class="expand__label">Show details</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </button>
+            <div class="expand__body" id="jarvis-more">
+              <ul class="bullets">
+                <li><strong>Tool-calling loop</strong> on the Mistral API: the model can use tools for up to 6 rounds, with up to 4 tool calls in each round.</li>
+                <li><strong>Risk tiers (0 to 3).</strong> Each tool call is sorted by risk. Higher risk tiers and unknown tools are blocked.</li>
+                <li><strong>Safety checks:</strong> Pydantic validation of every tool input, a workspace boundary so the assistant can only touch one folder, and a command allowlist.</li>
+                <li><strong>Secrets</strong> are kept in the operating system keyring, not in files.</li>
+                <li><strong>Cost ledger</strong> in SQLite to track what each call costs.</li>
+                <li><strong>Memory:</strong> conversations are saved into a Neo4j graph. Reading memory back into answers is not connected yet.</li>
+                <li>A desktop overlay built with <strong>Tauri and React</strong>, and about <strong>12 pytest test files</strong>.</li>
+              </ul>
+              <p class="todo"><span class="badge badge--plan">Planned, not built yet</span> A Docker and gVisor sandbox, an approval step for risky actions, voice input and output, and extra tools.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile--lg tile--thesis reveal" aria-labelledby="thesis-tile-title">
+          <p class="meta mono">Honours thesis <span aria-hidden="true">·</span> UNSW <span aria-hidden="true">·</span> 2026</p>
+          <h3 class="tile__title" id="thesis-tile-title">Future citation prediction <span class="tile__sub">on academic graphs</span></h3>
+          <p>Can we predict which papers will be cited a lot in the future, from the paper's own details and the network around it?</p>
+          <dl class="facts">
+            <div><dt>Data</dt><dd>About 91,000 papers from five journals, in Neo4j</dd></div>
+            <div><dt>Evaluation</dt><dd>5 random seeds and paired bootstrap tests</dd></div>
+            <div><dt>Best model</dt><dd>Tuned LightGBM, AUC 0.7452</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Technologies">
+            <li>LightGBM</li><li>GraphSAGE</li><li>Neo4j</li><li>FastAPI</li><li>React</li>
+          </ul>
+          <p class="card-links">
+            <a class="link" href="#research">Read the research</a>
+            <a class="link" href="https://github.com/abdoali-zakir/thesis_code" target="_blank" rel="noopener">View on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </p>
+        </article>
+
+        <article class="tile tile--a reveal" id="terracast" aria-labelledby="terracast-title">
+          <p class="meta mono">UNSW team project, SENG3011 <span aria-hidden="true">·</span> February to May 2026</p>
+          <h3 class="tile__title" id="terracast-title">TerraCast <span class="tile__sub">Viticulture weather platform</span></h3>
+          <p>A weather and advisory platform for wine growers, with rainfall, frost, temperature and wind data collected and cleaned on AWS Lambda.</p>
+          <ul class="tags" aria-label="Technologies"><li>AWS Lambda</li><li>Next.js</li><li>OpenAI GPT-4o-mini</li><li>Jira</li><li>GitHub</li></ul>
+          <div class="expand">
+            <button class="expand__btn" type="button" aria-expanded="false" aria-controls="terracast-more" hidden>
+              <span class="expand__label">Show details</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </button>
+            <div class="expand__body" id="terracast-more">
+              <ul class="bullets">
+                <li>Automated collecting and cleaning of rainfall, frost, temperature and wind data on <strong>AWS Lambda</strong>.</li>
+                <li>Contributed to API design and testing and worked in an Agile team using Jira and Confluence.</li>
+                <li>Part of the project used a language model to turn weather data into growing advice.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile--b reveal" id="fuzzing" aria-labelledby="fuzzing-title">
+          <p class="meta mono">UNSW project</p>
+          <h3 class="tile__title" id="fuzzing-title">Automated testing and fuzzing framework</h3>
+          <p>A tool that tests software by feeding it unexpected inputs.</p>
+          <dl class="numbers">
+            <div><dt>Vulnerabilities found</dt><dd>12+</dd></div>
+            <div><dt>More test coverage</dt><dd>45%</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Technologies"><li>Python</li></ul>
+        </article>
+
+        <article class="tile tile--c reveal" id="invoice" aria-labelledby="invoice-title">
+          <p class="meta mono">UNSW team project, SENG2021</p>
+          <h3 class="tile__title" id="invoice-title">Cloud invoice management API</h3>
+          <ul class="bullets bullets--tight">
+            <li>Built backend API features for creating and managing invoices.</li>
+            <li>Used Docker for local setup and cloud deployment on AWS, and worked in a team using Jira and Confluence.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>AWS</li></ul>
+        </article>
+
+        <article class="tile tile--c reveal" id="fishery" aria-labelledby="fishery-title">
+          <p class="meta mono">Machine learning notebook <span aria-hidden="true">·</span> 2026</p>
+          <h3 class="tile__title" id="fishery-title">Fishery MARL <span class="tile__sub">Three boats on a shared lake</span> <span class="badge badge--wip">In progress</span></h3>
+          <p>Three fishing vessels share one lake, and each learns when to fish.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li><li>PPO and MAPPO</li></ul>
+          <div class="expand">
+            <button class="expand__btn" type="button" aria-expanded="false" aria-controls="fishery-more" hidden>
+              <span class="expand__label">Show details</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </button>
+            <div class="expand__body" id="fishery-more">
+              <ul class="bullets">
+                <li>A simulation of three fishing vessels sharing one lake, where each learns when to fish.</li>
+                <li>Uses reinforcement learning (PPO and MAPPO) and the Schaefer fish growth model.</li>
+                <li>Judged with a Kobe plot (is the fish stock healthy?) and Jain's fairness index (is the catch shared fairly?).</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile--a reveal" id="fakenews" aria-labelledby="fakenews-title">
+          <p class="meta mono">UNSW COMP9444, group project</p>
+          <h3 class="tile__title" id="fakenews-title">Fake news detection ablation study</h3>
+          <p>Extended a Fuzzy Deep Hybrid Network on the LIAR dataset with emotion-based features, then tested each change one at a time.</p>
+          <dl class="numbers">
+            <div><dt>Configurations tested</dt><dd>69</dd></div>
+            <div><dt>Result</dt><dd>Null</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li></ul>
+          <div class="expand">
+            <button class="expand__btn" type="button" aria-expanded="false" aria-controls="fakenews-more" hidden>
+              <span class="expand__label">Show details</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </button>
+            <div class="expand__body" id="fakenews-more">
+              <ul class="bullets">
+                <li>Extended a Fuzzy Deep Hybrid Network on the <strong>LIAR</strong> dataset by adding features based on emotion.</li>
+                <li>Ran a <strong>69-configuration ablation study</strong> to test each change one at a time.</li>
+                <li>Found a clear <strong>null result</strong> (the emotion features did not help) and documented it in an IEEE-format report and notebook.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="tile tile--b reveal" id="resnet" aria-labelledby="resnet-title">
+          <p class="meta mono">UNSW COMP9517, group project</p>
+          <h3 class="tile__title" id="resnet-title">Fine-tuning ResNet-18 on iNaturalist</h3>
+          <p>A 500-class subset of iNaturalist-2021, with Grad-CAM to show which parts of an image the model looked at.</p>
+          <dl class="numbers">
+            <div><dt>Top-1, pretrained</dt><dd>61.02%</dd></div>
+            <div><dt>Top-1, from scratch</dt><dd>26.90%</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li></ul>
+        </article>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="more">
+        <h3 class="more__title">More work</h3>
+        <ul class="more__list">
+          <li class="more__item" id="aml">
+            <div class="more__name"><h4>Anti-money laundering graph analytics</h4><p class="meta mono">Graph analytics project</p></div>
+            <p class="more__desc">Used attribute-based and structure-based similarity, including Jaccard similarity, to find accounts with alike behaviour in a transaction graph.</p>
+            <p class="more__tech mono">Neo4j, Graph Data Science, Cypher, APOC</p>
+          </li>
+          <li class="more__item" id="meeting">
+            <div class="more__name"><h4>Meeting summary platform</h4><p class="meta mono">Hackathon, top 10 <span aria-hidden="true">·</span> AI Society UNSW x Atlassian x Mistral</p></div>
+            <p class="more__desc">With a team, built a platform that creates meeting summaries tailored to each role. Placed in the top 10.</p>
+            <p class="more__tech mono">Python, Mistral API</p>
+          </li>
+          <li class="more__item" id="playwright">
+            <div class="more__name"><h4>Playwright test automation framework</h4><p class="meta mono">On-campus technical assessment hosted by Rhombus AI (not employment)</p></div>
+            <p class="more__desc">11 test cases across UI login, UI pipeline and API upload, on Chromium, Firefox and API projects. Used the Page Object Model and fixtures, plus a Pandas CSV validator that passed all 8 checks on sample data. Tracked down three root causes of test failures: a single-page app that never became "network idle", login redirect behaviour, and undocumented API endpoints.</p>
+            <p class="more__tech mono">Playwright, TypeScript, Python, Pandas</p>
+          </li>
+          <li class="more__item" id="toohak">
+            <div class="more__name"><h4>TOOHAK</h4><p class="meta mono">UNSW project</p></div>
+            <p class="more__desc">A multiplayer quiz game with a Node.js back end and a React front end.</p>
+            <p class="more__tech mono">Express.js, React</p>
+          </li>
+          <li class="more__item" id="resonate">
+            <div class="more__name"><h4>Resonate assessment</h4><p class="meta mono">Technical assessment</p></div>
+            <p class="more__desc">Built a Base34 unique-code encoder and a Vite and React contacts app.</p>
+            <p class="more__tech mono">Vite, React</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section wrap" id="research" aria-labelledby="research-title">
+      <header class="section__head">
+        <h2 id="research-title">Research</h2>
+        <p class="section__dek">My honours thesis, including the results that did not go my way.</p>
+      </header>
+
+      <article class="research" aria-labelledby="thesis-title">
+        <div class="research__intro">
+          <p class="meta mono">UNSW, COMP4951, COMP4952 and Thesis C <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> Supervisor: Dr Zhengyi Yang</p>
+          <h3 class="research__title" id="thesis-title">Future citation prediction on academic graphs</h3>
+          <p class="research__question"><span class="label mono">The question</span> Can we predict which research papers will be cited a lot in the future, using the paper's own details and the network of papers and authors around it?</p>
+        </div>
+
+        <div class="research__findings">
+          <h4 class="research__h">What I found</h4>
+          <!-- TODO: confirm thesis comparison total, counts sum to 34 -->
+          <p class="findings__lead">Across the main comparisons:</p>
+          <ul class="findings">
+            <li class="finding finding--up"><span class="finding__n">3</span><span class="finding__l">improved</span></li>
+            <li class="finding finding--down"><span class="finding__n">12</span><span class="finding__l">were worse</span></li>
+            <li class="finding finding--flat"><span class="finding__n">19</span><span class="finding__l">showed no difference</span></li>
+          </ul>
+          <ul class="bullets">
+            <li>A tuned LightGBM model led overall. It reached AUC <strong>0.7452</strong> on the main cohort and <strong>0.7941</strong> on a holdout of mature papers.</li>
+            <li>The more complex graph models did not beat the simpler tabular model. Author links did not add useful signal in these tests.</li>
+          </ul>
+          <p class="pull">I learned to test fairly, report results that did not work, and not trust a fancy model just because it is fancy.</p>
+        </div>
+
+        <div class="research__cols">
+          <div>
+            <h4 class="research__h">What I built</h4>
+            <ul class="bullets">
+              <li>A system using about <strong>91,000 papers from five journals (DBLP V18)</strong>, stored in <strong>Neo4j</strong>.</li>
+              <li>Two kinds of models: a <strong>LightGBM</strong> tabular baseline and a <strong>heterogeneous GraphSAGE</strong> graph neural network. The Thesis B results reached an AUC of about 0.73 and F1 of about 0.62.</li>
+              <li>A demo served with <strong>FastAPI</strong> and a <strong>React</strong> front end.</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="research__h">A stricter evaluation in Thesis C</h4>
+            <ul class="bullets">
+              <li>Yearly snapshots (2020 to 2024) with <strong>automated leakage tests</strong>, so no future information reaches training.</li>
+              <li>Runs over <strong>5 random seeds</strong> and <strong>paired bootstrap tests</strong> to see whether differences were real.</li>
+              <li>Extra models and checks: lag features, GCN, GAT, graph centrality, text embeddings, recency weighting and a five-horizon prediction head.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="research__earlier"><span class="label mono">Earlier stage, Thesis A</span> A 10-week literature review of temporal graph neural networks for citation prediction, focused on the CDCHGN architecture. It included a report, a seminar and an interactive maths explainer.</p>
+        <p class="card-links">
+          <a class="link" href="https://github.com/abdoali-zakir/thesis_code" target="_blank" rel="noopener">View the code on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </p>
+      </article>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section wrap" id="skills" aria-labelledby="skills-title">
+      <header class="section__head">
+        <h2 id="skills-title">Skills</h2>
+        <p class="section__dek">What I work with, and where I have used it.</p>
+      </header>
+
+      <div class="glance">
+        <dl class="glance__list">
+          <div><dt>Languages</dt><dd>Python, SQL, JavaScript, TypeScript, Java and C (university work)</dd></div>
+          <div><dt>Data and pipelines</dt><dd>PySpark, Databricks, PostgreSQL, DuckDB, SQLite, Pandas, Neo4j (Cypher), ETL design, data quality checks</dd></div>
+          <div><dt>Machine learning</dt><dd>PyTorch, PyTorch Geometric, LightGBM, scikit-learn, graph neural networks, reinforcement learning (PPO)</dd></div>
+          <div><dt>Backend and web</dt><dd>FastAPI, Node.js, Express, React, Next.js</dd></div>
+          <div><dt>Cloud and tools</dt><dd>AWS (Lambda, S3, EC2, Amplify, Terraform), Docker, Git, GitHub Actions, Jira, Confluence, Tableau</dd></div>
+          <div><dt>Testing</dt><dd>pytest, unit testing, Playwright, fuzzing</dd></div>
+          <div><dt>AI tools</dt><dd>Claude Code, Cursor, GitHub Copilot, OpenAI and Mistral APIs</dd></div>
+          <div class="glance__cert"><dt>Certification</dt><dd>Neo4j Certified Professional</dd></div>
+        </dl>
+      </div>
+
+      <div class="graph" id="tech-graph">
+        <div class="graph__head">
+          <h3 class="graph__title">Where I've used each technology</h3>
+          <p class="graph__hint" id="graph-hint">Select a technology to light up the projects, research and roles that used it. Use the arrow keys to move between technologies.</p>
+        </div>
+
+        <div class="graph__body" hidden>
+          <svg class="graph__edges" aria-hidden="true" focusable="false"></svg>
+          <div class="graph__techs" role="toolbar" aria-label="Technologies" aria-describedby="graph-hint" aria-orientation="horizontal"></div>
+          <div class="graph__items">
+            <ul class="graph__list"></ul>
+          </div>
+          <p class="graph__status" role="status" aria-live="polite"></p>
+          <button class="graph__clear link" type="button" hidden>Clear selection</button>
+        </div>
+
+        <details class="graph__table">
+          <summary>Show as a list</summary>
+          <!-- Text alternative. main.js builds the interactive view from this table, so they always match. -->
+          <table class="tech-table">
+            <caption class="visually-hidden">Technologies and where I used them</caption>
+            <thead><tr><th scope="col">Technology</th><th scope="col">Used in</th></tr></thead>
+            <tbody>
+              <tr data-tech="python"><th scope="row">Python</th><td>Sentinel ETL, Jarvis, Fuzzing framework, Fishery MARL, Fake news study, ResNet-18 study, Meeting summary platform, Playwright framework, Enigma</td></tr>
+              <tr data-tech="neo4j"><th scope="row">Neo4j</th><td>Jarvis, Honours thesis, AML graph analytics, TCS</td></tr>
+              <tr data-tech="react"><th scope="row">React</th><td>Jarvis, Honours thesis, TOOHAK, Resonate assessment</td></tr>
+              <tr data-tech="fastapi"><th scope="row">FastAPI</th><td>Sentinel ETL, Jarvis, Honours thesis</td></tr>
+              <tr data-tech="postgresql"><th scope="row">PostgreSQL</th><td>Sentinel ETL, Cloud invoice API, Enigma</td></tr>
+              <tr data-tech="pytorch"><th scope="row">PyTorch</th><td>Fishery MARL, Fake news study, ResNet-18 study</td></tr>
+              <tr data-tech="nextjs"><th scope="row">Next.js</th><td>Sentinel ETL, TerraCast</td></tr>
+              <tr data-tech="pandas"><th scope="row">Pandas</th><td>Sentinel ETL, Playwright framework</td></tr>
+              <tr data-tech="openai"><th scope="row">OpenAI API</th><td>Sentinel ETL, TerraCast</td></tr>
+              <tr data-tech="mistral"><th scope="row">Mistral API</th><td>Jarvis, Meeting summary platform</td></tr>
+              <tr data-tech="aws"><th scope="row">AWS</th><td>TerraCast, Cloud invoice API</td></tr>
+              <tr data-tech="pyspark"><th scope="row">PySpark</th><td>TCS</td></tr>
+              <tr data-tech="databricks"><th scope="row">Databricks</th><td>TCS</td></tr>
+              <tr data-tech="duckdb"><th scope="row">DuckDB</th><td>Sentinel ETL</td></tr>
+              <tr data-tech="sqlite"><th scope="row">SQLite</th><td>Jarvis</td></tr>
+              <tr data-tech="lightgbm"><th scope="row">LightGBM</th><td>Honours thesis</td></tr>
+              <tr data-tech="gnn"><th scope="row">Graph neural networks</th><td>Honours thesis</td></tr>
+              <tr data-tech="cypher"><th scope="row">Cypher</th><td>AML graph analytics</td></tr>
+              <tr data-tech="pytest"><th scope="row">pytest</th><td>Jarvis</td></tr>
+              <tr data-tech="playwright"><th scope="row">Playwright</th><td>Playwright framework</td></tr>
+              <tr data-tech="typescript"><th scope="row">TypeScript</th><td>Playwright framework</td></tr>
+              <tr data-tech="nodejs"><th scope="row">Node.js</th><td>Cloud invoice API</td></tr>
+              <tr data-tech="express"><th scope="row">Express</th><td>TOOHAK</td></tr>
+              <tr data-tech="docker"><th scope="row">Docker</th><td>Cloud invoice API</td></tr>
+              <tr data-tech="githubactions"><th scope="row">GitHub Actions</th><td>Enigma</td></tr>
+              <tr data-tech="tableau"><th scope="row">Tableau</th><td>Enigma</td></tr>
+              <tr data-tech="jira"><th scope="row">Jira</th><td>TerraCast</td></tr>
+            </tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section wrap" id="education" aria-labelledby="education-title">
+      <header class="section__head">
+        <h2 id="education-title">Education</h2>
+      </header>
+      <div class="edu">
+        <div class="edu__item">
+          <p class="mono">September 2024 to December 2026</p>
+          <h3 class="edu__degree">Bachelor of Engineering (Honours), Software Engineering</h3>
+          <p class="edu__school">University of New South Wales (UNSW), Sydney</p>
+          <p class="edu__note">ENGG4999: 60 days of industrial training, 30 at TCS and 30 at Futures.</p>
+        </div>
+        <div class="edu__item">
+          <p class="mono">July 2022 to May 2024</p>
+          <h3 class="edu__degree">Bachelor of Science, Computer Science and Engineering</h3>
+          <p class="edu__school">Manipal Academy of Higher Education, India</p>
+        </div>
+      </div>
+      <details class="disclosure">
+        <summary><span>Other university work</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="table-wrap">
+          <table class="course-table">
+            <thead><tr><th scope="col">Course</th><th scope="col">What I did</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">COMP3421 (Computer Graphics)</th><td>Built a voxel scene in OpenGL (MiniCraft) and worked on a voxel game assignment</td></tr>
+              <tr><th scope="row">COMP3411 (Artificial Intelligence)</th><td>Designed search heuristics for the Tower of Hanoi puzzle and built decision trees to predict customer churn</td></tr>
+              <tr><th scope="row">SENG2021 and SENG3011</th><td>Software engineering team projects with Agile, Jira, Confluence and AWS</td></tr>
+              <tr><th scope="row">COMP9444, COMP9517</th><td>Machine learning and computer vision group projects (see Projects)</td></tr>
+              <tr><th scope="row">ENGG4999</th><td>60 days of industrial training: 30 at TCS and 30 at Futures</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============ HOW I WORK ============ -->
+    <section class="section wrap" id="how-i-work" aria-labelledby="how-title">
+      <header class="section__head">
+        <h2 id="how-title">How I work</h2>
+      </header>
+      <ul class="principles">
+        <li><h3>Plan, build, check</h3><p>I break work into small steps and test each one.</p></li>
+        <li><h3>AI tools, with review</h3><p>I use Claude Code, Cursor and Copilot to move faster, but I read every change and run tests before accepting it.</p></li>
+        <li><h3>Honest results</h3><p>I report what did not work as clearly as what did.</p></li>
+        <li><h3>Plain language</h3><p>I like explaining technical results so anyone on the team can follow them.</p></li>
+      </ul>
+    </section>
+
+    <!-- ============ LEADERSHIP ============ -->
+    <section class="section section--tight wrap" id="leadership" aria-labelledby="leadership-title">
+      <header class="section__head">
+        <h2 id="leadership-title">Leadership and community</h2>
+      </header>
+      <ul class="lead-list">
+        <li><strong>Student Ambassador, UNSW.</strong> Volunteer at UNSW Open Day, helping future students understand the university and its culture.</li>
+        <li><strong>Secretary, Social Football Society, UNSW.</strong></li>
+        <li><strong>Software Team Lead and Sports Captain, Enigma Technical Society (Manipal).</strong></li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <h2 class="contact__title" id="contact-title">Interested in building something together?</h2>
+      <p class="contact__body">Whether it's AI, backend engineering, or scalable data systems, I'd love to chat.</p>
+      <div class="contact__actions">
+        <a class="btn btn--primary btn--lg" href="mailto:abdoali30112004@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+        <button class="btn btn--lg copy-email" type="button" data-email="abdoali30112004@gmail.com" hidden>
+          <svg class="icon icon--copy" aria-hidden="true"><use href="#i-copy"/></svg>
+          <svg class="icon icon--check" aria-hidden="true"><use href="#i-check"/></svg>
+          <span class="copy-email__label">Copy email</span>
+        </button>
+        <a class="btn btn--lg" href="https://www.linkedin.com/in/abdoali-zakir-08b739249" target="_blank" rel="noopener">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn--lg" href="https://github.com/abdoali-zakir" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <p class="contact__email mono">abdoali30112004@gmail.com</p>
+      <p class="visually-hidden" role="status" aria-live="polite" id="copy-status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>&copy; 2026 Abdoali Mazhar Zakir</p>
+      <p class="sydney-time mono" hidden>Sydney time <span class="sydney-time__value"></span></p>
+      <p><a class="link" href="#top">Back to top</a></p>
+    </div>
+  </footer>
+</body>
 </html>
